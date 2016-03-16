@@ -1,4 +1,4 @@
-# Bienvenidos a la página principal
+# Bienvenidos a la Wiki
 
 En ésta página se presentará la información del proyecto del CouchInn
 
