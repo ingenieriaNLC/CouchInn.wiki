@@ -1,1 +1,11 @@
-..
+En este apartado se van a registrar las minutas tanto presenciales como virtuales.
+
+
+**17/03/2016**- Preparamos las preguntas para la primer entrevista con el cliente.
+**18/03/2016**- Se realizo la primera entrevista con el dueño de CouchInn. Obtuvimos mayor parte de los requisitos para el sistema. Se documentó un total de 21 preguntas, en las cuales se obtuvo la siguiente información detallada:
+Nombre y apellido de los dueños del blog, estado actual de la empresa, enlace del blog CouchInn, nombre de los dueños, información de los usuarios, funcionalidades, características del diseño.
+Quedaron pendientes las siguientes cuestiones:
+Cuáles son todos los beneficios de los suarios Premium, información acerca de las preguntas y respuestas publicas. 
+
+
+**1/04/2016**- Se realizo la segunda entrevista con el dueño de CouchInn. Se obtuvo mas detalles de los requisitos obtenidos en la primer entrevista. 
