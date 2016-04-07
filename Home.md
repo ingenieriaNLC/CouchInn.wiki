@@ -18,8 +18,6 @@ Actualmente CouchInn se presenta a los usuarios a través de un blog que es admi
 
 
 
-**18/03/2016**- Se realizo la primera entrevista con el dueño de CouchInn. 
-
-Obtuvimos mayor parte de los requisitos para el sistema. 
+**18/03/2016**- Se realizo la primera entrevista con el dueño de CouchInn. Obtuvimos mayor parte de los requisitos para el sistema. 
 
 **1/04/2016**- Se realizo la segunda entrevista con el dueño de CouchInn. Se obtuvo mas detalles de los requisitos obtenidos en la primer entrevista. 
