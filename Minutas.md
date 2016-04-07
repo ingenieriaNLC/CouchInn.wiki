@@ -8,5 +8,9 @@ Nombre y apellido de los dueños del blog, estado actual de la empresa, enlace d
 Quedaron pendientes las siguientes cuestiones:
 Cuáles son todos los beneficios de los suarios Premium, información acerca de las preguntas y respuestas publicas. 
 
+**31/03/2016**- Preparamos las preguntas para la segunda entrevista con el cliente.
 
-**1/04/2016**- Se realizo la segunda entrevista con el dueño de CouchInn. Se obtuvo mas detalles de los requisitos obtenidos en la primer entrevista. 
+**1/04/2016**- Se realizo la segunda entrevista con el dueño de CouchInn. Se obtuvo mas detalles de los requisitos obtenidos en la primer entrevista. Se documentó un total de 6 preguntas, Se obtuvo la siguiente información detallada:
+Correo electrónico de la empresa, funcionalidades de los usuarios, información visible para personas no registradas.
+
+ 
