@@ -3,7 +3,7 @@
 En ésta página se presentará la información del proyecto del CouchInn
 
 Los integrantes del grupo **NLC** son:
-- **N**atalia Denisse Ortu (Scrum Team 
+- **N**atalia Denisse Ortu (Scrum Team)
 - **L**orena Belén Robles (Scrum Team - Scrum Master)
 - **C**amila Belén Miranda (Scrum Team - Product Owner)
 
