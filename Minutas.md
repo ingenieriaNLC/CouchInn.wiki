@@ -17,10 +17,16 @@ Correo electrónico de la empresa, funcionalidades de los usuarios, información
 
 **07/03/2016**- Se realizo la tercer entrevista con el dueño de CouchInn. La información detallada que se obtuvo es la siguiente:
 El monto que debe pagar un usuario para acceder a la categoría Premium es un total de U$100 (por única vez).
+
 Ofrecimos al cliente que, si una persona busca un Couch y no encuentra nada de su gusto, ésta podría recibir por e-mail alguna notificación cuando haya algun Couch disponible que se ajuste a las características que la persona deseaba. El cliente dijo que no quería esto.
+
 También ofrecimos verificación de personas por CAPTCHA (código para detectar robots), también fue rechazado por el cliente, momentáneamente.
+
 Cuestionamos al cliente acerca del mantenimiento que tendrá el sistema. Se ofreció una garantía de 6 meses, en los cuales el mantenimiento será gratuito, y luego de esos 6 meses, se organizarán las reuniones y el mantenimiento será pago. Se hará una copia de seguridad de los datos, todos los días a las 3:00 a.m., o un horario fijo en el que el sistema sea menos utilizado, ya que la copia de seguridad hará que el sistema no funcione por aproximadamente 1 minuto.
+
 El cliente nos informó que no hay un límite de fotos para los usuarios que publiquen sus Couch, pero como mínimo deben colocar una.
+
 Preguntamos al cliente sobre cómo desea manejar las de situaciones de spam. Por ejemplo, si un usuario publica reiteradas veces su Couch a modo de obtener publicidad, el cliente nos informó que el/los dueño/s de CouchInn es el encargado de expulsar al usuario. Cualquier otra situación que el dueño de CouchInn determine como inapropiada será motivo de expulsión. Otra situación similar, es, por ejemplo, que el dueño de CouchInn elimine una publicación de un usuario, si determina que la publicación es de carácter inadecuado 
-Preguntamos si deseaba que haya algún límite de carácteres en los comentarios, y la respuesta del cliente fue que no.
+
+Preguntamos si deseaba que haya algún límite de caracteres en los comentarios, y la respuesta del cliente fue que no.
 Ofrecimos confirmación de e-mail al registrarse, el cliente dijo que no.
