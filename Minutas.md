@@ -15,7 +15,7 @@ Correo electrónico de la empresa, funcionalidades de los usuarios, información
 
 **07/04/2016** - Se propusieron algunas cuestiones respecto del diseño del sistema. Se prepararon preguntas para una tercer entrevista con el cliente el día 08/04/2016. Se plantearon dudas acerca de la próxima entrega.
 
-**07/03/2016**- Se realizo la tercer entrevista con el dueño de CouchInn. La información detallada que se obtuvo es la siguiente:
+**07/04/2016**- Se realizo la tercer entrevista con el dueño de CouchInn. La información detallada que se obtuvo es la siguiente:
 El monto que debe pagar un usuario para acceder a la categoría Premium es un total de U$100 (por única vez).
 
 Ofrecimos al cliente que, si una persona busca un Couch y no encuentra nada de su gusto, ésta podría recibir por e-mail alguna notificación cuando haya algun Couch disponible que se ajuste a las características que la persona deseaba. El cliente dijo que no quería esto.
