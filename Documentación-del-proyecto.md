@@ -7,7 +7,8 @@ https://files.acrobat.com/a/preview/a7e657e7-6d7f-4223-9997-67131c08fdb9
 _**Re-entrega 1**_
 https://www.dropbox.com/s/tsc254xyh89nf0j/Reentrega%201-%20Grupo%2025.rar?dl=0
 
-
+_**Re-entrega 2**_
+https://files.acrobat.com/a/preview/f51dc7a6-9a11-4224-9153-651dba991f6e
 
 
 
