@@ -31,10 +31,10 @@ Preguntamos al cliente sobre cómo desea manejar las de situaciones de spam. Por
 Preguntamos si deseaba que haya algún límite de caracteres en los comentarios, y la respuesta del cliente fue que no.
 Ofrecimos confirmación de e-mail al registrarse, el cliente dijo que no.
 
-**17/05/2016**
+**17/05/2016**-
 Listamos todas las historias de usuario en el Pivotal Tracker, obteniendo un total de 37 historias. 
 
-**20/05/2016**
+**20/05/2016**-
 Se realizo una reunión para la puntuación de las historias. Como equipo, cada uno de los integrantes, las puntuamos según lo que nos parecía la complejidad de la historia, considerando el tiempo que nos tomaria en desarrollar y debatimos una puntuación final para cada una de ellas. Acordamos que el Scrum Master para la primera demo será Camila Miranda. Se puntuaron las siguientes **11 historias**, que serán desarrolladas para el sprint #1:
 
 -Como administrador quiero poder **visualizar un listado de los tipos de hospedajes**
@@ -59,8 +59,8 @@ Se realizo una reunión para la puntuación de las historias. Como equipo, cada 
 
 -Como usuario quiero poder **visualizar la información de un couch determinado**.
 
-**26/05/2016**
+**26/05/2016**-
 Comenzamos con el desarrollo de los siguientes tres módulos: **iniciar sesión, cerrar sesión y  agregar un tipo de hospedaje**.
 
-**27/05/2016**
+**27/05/2016**-
 Terminamos con el desarrollo de los modulos: **iniciar sesion, cerrar sesion y agregar tipo de hospedaje**. 
