@@ -36,16 +36,27 @@ Listamos todas las historias de usuario en el Pivotal Tracker, obteniendo un tot
 
 **20/05/2016**
 Se realizo una reunión para la puntuación de las historias. Como equipo, cada uno de los integrantes, las puntuamos según lo que nos parecía la complejidad de la historia, considerando el tiempo que nos tomaria en desarrollar y debatimos una puntuación final para cada una de ellas. Acordamos que el Scrum Master para la primera demo será Camila Miranda. Se puntuaron las siguientes **11 historias**, y serán desarrolladas para el sprint #1:
--Como administrador quiero poder visualizar un listado de los tipos de hospedajes
+
+-Como administrador quiero poder **visualizar un listado de los tipos de hospedajes**
+
 -Como administrador quiero poder **agregar un tipo de hospedaje**
+
 -Como administrador quiero poder **modificar un tipo de hospedaje**
+
 -Como administrador quiero poder **eliminar un tipo de hospedaje**
+
 -Como usuario quiero poder **registrar**me para poder ofrecer alojamiento o alojarme.
+
 -Como usuario registrado quiero poder **iniciar sesión** en el sistema
+
 -Como usuario registrado quiero poder **cerrar sesión** en el sistema
+
 -Como usuario registrado quiero poder **recuperar mi contraseña**
+
 -Como usuario registrado quiero poder **realizar el pago para acceder a la categoría premium**
+
 -Como usuario/usuario registrado quiero poder **visualizar un listado de todos los couch**.
+
 -Como usuario quiero poder **visualizar la información de un couch determinado**.
 
 **26/05/2016**
