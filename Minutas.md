@@ -35,7 +35,7 @@ Ofrecimos confirmación de e-mail al registrarse, el cliente dijo que no.
 Listamos todas las historias de usuario en el Pivotal Tracker, obteniendo un total de 37 historias. 
 
 **20/05/2016**-
-Se realizo una reunión para la puntuación de las historias. Como equipo, cada uno de los integrantes, las puntuamos según lo que nos parecía la complejidad de la historia, considerando el tiempo que nos tomaria en desarrollar y debatimos una puntuación final para cada una de ellas. Acordamos que el Scrum Master para la primera demo será Camila Miranda. Se puntuaron las siguientes **11 historias**, que serán desarrolladas para el sprint #1:
+Se realizo una reunión para la puntuación de las historias de usuario. Como equipo, cada uno de los integrante eligió una puntuación para cada una de las historias reflejando la complejidad que representa el desarrollo de la misma, considerando el tiempo que nos llevaría su implementación. Se debatió una puntuación final para cada una de ellas. Acordamos que el Scrum Master para la primera DEMO será Camila Miranda. Se puntuaron las siguientes **11 historias**, que serán desarrolladas para el Sprint #1:
 
 -Como administrador quiero poder **visualizar un listado de los tipos de hospedajes**
 
@@ -45,7 +45,7 @@ Se realizo una reunión para la puntuación de las historias. Como equipo, cada 
 
 -Como administrador quiero poder **eliminar un tipo de hospedaje**
 
--Como usuario quiero poder **registrar**me para poder ofrecer alojamiento o alojarme.
+-Como usuario quiero poder **registrarme** para poder ofrecer alojamiento o alojarme.
 
 -Como usuario registrado quiero poder **iniciar sesión** en el sistema
 
@@ -63,4 +63,4 @@ Se realizo una reunión para la puntuación de las historias. Como equipo, cada 
 Comenzamos con el desarrollo de los siguientes tres módulos: **iniciar sesión, cerrar sesión y  agregar un tipo de hospedaje**.
 
 **27/05/2016**-
-Terminamos con el desarrollo de los modulos: **iniciar sesion, cerrar sesion y agregar tipo de hospedaje**. 
+Terminamos con el desarrollo de los módulos: **iniciar sesión, cerrar sesión y agregar tipo de hospedaje**. 
