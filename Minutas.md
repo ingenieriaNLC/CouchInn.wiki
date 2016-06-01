@@ -64,3 +64,9 @@ Comenzamos con el desarrollo de los siguientes tres módulos: **iniciar sesión,
 
 **27/05/2016**-
 Terminamos con el desarrollo de los módulos: **iniciar sesión, cerrar sesión y agregar tipo de hospedaje**. 
+*
+*31/05/2016**-
+Terminado el Desarrollo de los modulos: modificacion de hospedaje, baja de hospedaje, listado de couchs, recuperar contraseña.
+
+**01/06/2016**-
+Se terminan todas las funcionalidades requeridas para la primera muestra al cliente. Se empieza el proceso de pruebas en el sistema para poder ofrecer un sistema libre de errores y con perfecta estabilidad.
