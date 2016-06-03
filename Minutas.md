@@ -60,13 +60,22 @@ Se realizo una reunión para la puntuación de las historias de usuario. Como eq
 -Como usuario quiero poder **visualizar la información de un couch determinado**.
 
 **26/05/2016**-
-Comenzamos con el desarrollo de los siguientes tres módulos: **iniciar sesión, cerrar sesión y  agregar un tipo de hospedaje**.
+Comenzamos con el desarrollo de los siguientes tres módulos: **registrarse, iniciar sesión, cerrar sesión y  agregar un tipo de hospedaje**.
 
 **27/05/2016**-
-Terminamos con el desarrollo de los módulos: **iniciar sesión, cerrar sesión y agregar tipo de hospedaje**. 
-*
-*31/05/2016**-
-Terminado el Desarrollo de los modulos: modificacion de hospedaje, baja de hospedaje, listado de couchs, recuperar contraseña.
+Terminamos con el desarrollo de los módulos: **registrarse, iniciar sesión, cerrar sesión y agregar tipo de hospedaje**. 
+
+**28/05/2016**-
+Comenzamos con el desarrollo de los módulos: **realizar el pago para acceder a la categoría premium, visualizar listado de tipos de hospedajes, visualizar información de couch**.
+
+**29/05/2016**-
+Terminamos con el desarrollo de los módulos: **realizar el pago para acceder a la categoría premium, visualizar listado de tipos de hospedajes, visualizar información de couch**.
+
+**30/05/2016**-
+Comenzamos con el desarrollo de los siguientes módulos: **modificación de tipo de hospedaje, baja de tipo de hospedaje, visualizar listado de couchs, recuperar contraseña**.
+
+**31/05/2016**-
+Terminado el Desarrollo de los módulos: **modificación  tipo de hospedaje, baja de tipo de hospedaje, visualizar listado de couchs, recuperar contraseña**.
 
 **01/06/2016**-
 Se terminan todas las funcionalidades requeridas para la primera muestra al cliente. Se empieza el proceso de pruebas en el sistema para poder ofrecer un sistema libre de errores y con perfecta estabilidad.
