@@ -79,3 +79,9 @@ Terminado el Desarrollo de los módulos: **modificación  tipo de hospedaje, baj
 
 **01/06/2016**-
 Se terminan todas las funcionalidades requeridas para la primera muestra al cliente. Se empieza el proceso de pruebas en el sistema para poder ofrecer un sistema libre de errores y con perfecta estabilidad.
+
+**15/06/2016**-
+Comenzamos con el desarrollo de los siguientes módulos: **modificación de datos de usuario, baja de couch, alta de couch**.
+
+**15/06/2016**-
+Se avanza en el desarrollo de los modulos:**modificación de datos de usuario, baja de couch, alta de couch** A su vez, se inicia el desarrollo del modulo de busqueda por categorias y se refinan el modulo de alta de couch, solucionando problemas con las fotos.
