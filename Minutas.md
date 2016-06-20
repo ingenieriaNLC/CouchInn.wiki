@@ -84,4 +84,7 @@ Se terminan todas las funcionalidades requeridas para la primera muestra al clie
 Comenzamos con el desarrollo de los siguientes módulos: **modificación de datos de usuario, baja de couch, alta de couch**.
 
 **19/06/2016**-
-Se avanza en el desarrollo de los modulos:**modificación de datos de usuario, baja de couch, alta de couch** A su vez, se inicia el desarrollo del modulo de busqueda por categorias y se refinan el modulo de alta de couch, solucionando problemas con las fotos.
+Se avanza en el desarrollo de los modulos:**modificación de datos de usuario, baja de couch, alta de couch** A su vez, se inicia el desarrollo de: ** modulo de busqueda por categorias** y se refina el **modulo de alta de couch**, solucionando problemas con las fotos.
+
+**20/06/2016**-
+Se termina el desarrollo de los modulos:**modificación de datos de usuario,alta de couch**
