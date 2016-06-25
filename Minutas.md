@@ -80,11 +80,44 @@ Terminado el Desarrollo de los módulos: **modificación  tipo de hospedaje, baj
 **01/06/2016**-
 Se terminan todas las funcionalidades requeridas para la primera muestra al cliente. Se empieza el proceso de pruebas en el sistema para poder ofrecer un sistema libre de errores y con perfecta estabilidad.
 
+**3/06/2016**- Se realizo el sprint #1 con el cliente.
+
+**10/06/2016**-
+Se realizo una reunión para la puntuación de las historias de usuario para el segundo sprint. Como equipo,cada uno de los integrantes eligió una puntuación para cada una de las historias reflejando la complejidad que representa el desarrollo de las mismas, considerando el tiempo que nos llevaría su implementación (tendiendo en cuenta que la velocidad para este segundo sprint debia superarse). Se debatió una puntuación final para cada una de ellas. Acordamos que el Scrum Master para la 2da DEMO será Lorena Robles. Se puntuaron las siguientes **8 historias**, que serán desarrolladas para el Sprint #2:
+
+-Como usuario registrado quiero poder **modificar mis datos**.
+
+-Como usuario registrado quiero poder **editar los datos de una determinada publicación de couch**.
+
+-Como usuario registrado quiero poder **agregar una publicación de un couch** para que sea visible por el resto de los usuarios.
+
+-Como usuario quiero poder **buscar un couch utilizando varios filtros de búsqueda**.
+
+-Como usuario registrado quiero poder **eliminar una publicación de un couch**.
+
+-Como usuario registrado quiero poder **despublicar una publicación de couch**.
+
+-Como usuario registrado quiero **visualizar un listado de mis hospedajes**.
+
+-Como usuario registrado quiero poder **realizar la reserva de un couch determinado**.
+
 **15/06/2016**-
-Comenzamos con el desarrollo de los siguientes módulos: **modificación de datos de usuario, baja de couch, alta de couch**.
+Comenzamos con el desarrollo de los siguientes módulos: **modificación de datos de usuario, modificación de datos de un couch, agregar publicación de un couch**.
+
+**16/06/2016**-
+Comenzamos con el desarrollo del siguiente módulo: **visualizar listado de couchs de un usuario, eliminar publicación de un couch**.
+
+**17/06/2016**-
+Se termina el desarrollo del siguiente módulo: **visualizar listado de couchs de un usuario, elimina publicación de un couch**.
 
 **19/06/2016**-
-Se avanza en el desarrollo de los modulos:**modificación de datos de usuario, baja de couch, alta de couch** A su vez, se inicia el desarrollo de: ** modulo de busqueda por categorias** y se refina el **modulo de alta de couch**, solucionando problemas con las fotos.
+Se avanza en el desarrollo de los módulos:**modificación de datos de usuario, modificación de datos de un couch, agregar publicación de un couch** A su vez, se inicia el desarrollo del modulo: **búsqueda de couchs utilizando varios filtros de búsqueda** y se refina el **modulo de alta de couch**, solucionando problemas con las fotos.
 
-**20/06/2016**-
-Se termina el desarrollo de los modulos:**modificación de datos de usuario,alta de couch**
+**21/06/2016**-
+Comenzamos con el desarrollo del modulo: **despublicar couch**. Se termina el desarrollo de los módulos:**modificación de datos de usuario, agregar publicación de un couch, eliminar publicación de un couch**. 
+
+**23/06/2016**-
+Comenzamos con el desarrollo del modulo: **solicitar reserva de un couch**.
+
+**24/06/2016**-Se termina el desarrollo del modulo:** solicitar reserva de un couch**. Terminando todas las funcionalidades requeridas para la segunda muestra al cliente. Se empieza el proceso de pruebas en el sistema para poder ofrecer un sistema libre de errores y con perfecta estabilidad. 
+
