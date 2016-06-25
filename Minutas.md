@@ -111,7 +111,7 @@ Comenzamos con el desarrollo del siguiente módulo: **visualizar listado de couc
 Se termina el desarrollo del siguiente módulo: **visualizar listado de couchs de un usuario, elimina publicación de un couch**.
 
 **19/06/2016**-
-Se avanza en el desarrollo de los módulos:**modificación de datos de usuario, modificación de datos de un couch, agregar publicación de un couch** A su vez, se inicia el desarrollo del modulo: **búsqueda de couchs utilizando varios filtros de búsqueda** y se refina el **modulo de alta de couch**, solucionando problemas con las fotos.
+Se avanza en el desarrollo de los módulos:**modificación de datos de usuario, modificación de datos de un couch, agregar publicación de un couch**. A su vez, se inicia el desarrollo del modulo: **búsqueda de couchs utilizando varios filtros de búsqueda** y se refina el **modulo de alta de couch**, solucionando problemas con las fotos.
 
 **21/06/2016**-
 Comenzamos con el desarrollo del modulo: **despublicar couch**. Se termina el desarrollo de los módulos:**modificación de datos de usuario, agregar publicación de un couch, eliminar publicación de un couch**. 
@@ -119,5 +119,5 @@ Comenzamos con el desarrollo del modulo: **despublicar couch**. Se termina el de
 **23/06/2016**-
 Comenzamos con el desarrollo del modulo: **solicitar reserva de un couch**.
 
-**24/06/2016**-Se termina el desarrollo del modulo:** solicitar reserva de un couch**. Terminando todas las funcionalidades requeridas para la segunda muestra al cliente. Se empieza el proceso de pruebas en el sistema para poder ofrecer un sistema libre de errores y con perfecta estabilidad. 
+**24/06/2016**-Se termina el desarrollo del modulo: **solicitar reserva de un couch**. Terminando todas las funcionalidades requeridas para la segunda muestra al cliente. Se empieza el proceso de pruebas en el sistema para poder ofrecer un sistema libre de errores y con perfecta estabilidad. 
 
