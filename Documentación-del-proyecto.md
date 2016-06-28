@@ -25,6 +25,5 @@ https://www.dropbox.com/s/4tugkkypiah8jyy/PGP-2016-UltimoCorregido.doc?dl=0
 _**Re-entrega 4:**_
 https://www.dropbox.com/home/Ingenieria%20de%20Software%20II/Entrega%204?preview=Riesgos+-+Correcciones.doc
 
-
 En este apartado se documentarán cuestiones de diseño, bocetos, etc.
 
