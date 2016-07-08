@@ -121,6 +121,17 @@ Comenzamos con el desarrollo del modulo: **solicitar reserva de un couch**.
 
 **24/06/2016**-Se termina el desarrollo del modulo: **solicitar reserva de un couch**. Terminando todas las funcionalidades requeridas para la segunda muestra al cliente. Se empieza el proceso de pruebas en el sistema para poder ofrecer un sistema libre de errores y con perfecta estabilidad. 
 
+**26/06/2016**- Se determinaron las funcionalidades a desarrollar para el Sprint #3:
+-Puntuar usuario.
+-Obtener un reporte de las solicitudes aceptadas entre dos fechas.
+-Visualizar un listado de los hospedajes donde me alojé.
+-Puntuar couch.
+-Conocer la ganancia obtenida entre dos fechas. 
+-Rechazar reserva. 
+-Aceptar reserva.
+-Hacer una pregunta en un couch.
+-Responder una pregunta.
+
 **26/06/2016**-
 Comenzamos con el desarrollo de los siguientes módulos: **hacer una pregunta, responder una pregunta, rechazar reserva y aceptar una reserva. **
 
