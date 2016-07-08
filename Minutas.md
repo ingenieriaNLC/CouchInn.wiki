@@ -142,7 +142,7 @@ Comenzamos con el desarrollo del modulo: **solicitar reserva de un couch**.
 
 
 **26/06/2016**-
-Comenzamos con el desarrollo de los siguientes módulos: hacer una pregunta, responder una pregunta, rechazar reserva y aceptar una reserva. 
+Comenzamos con el desarrollo de los siguientes módulos: **hacer una pregunta, responder una pregunta, rechazar reserva y aceptar una reserva.** 
 
 **28/06/2016**-
 Comenzamos con el desarrollo del siguiente módulo: **obtener la ganancia entre dos fechas.**
