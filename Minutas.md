@@ -121,3 +121,26 @@ Comenzamos con el desarrollo del modulo: **solicitar reserva de un couch**.
 
 **24/06/2016**-Se termina el desarrollo del modulo: **solicitar reserva de un couch**. Terminando todas las funcionalidades requeridas para la segunda muestra al cliente. Se empieza el proceso de pruebas en el sistema para poder ofrecer un sistema libre de errores y con perfecta estabilidad. 
 
+**26/06/2016**-
+Comenzamos con el desarrollo de los siguientes módulos: **hacer una pregunta, responder una pregunta, rechazar reserva y aceptar una reserva. **
+
+**28/06/2016**-
+Comenzamos con el desarrollo del siguiente módulo: **obtener la ganancia entre dos fechas.**
+
+**30/06/2016**-
+Comenzamos con el desarrollo de los siguientes módulos: **visualizar un listado de los hospedajes donde me alojé, obtener un reporte de las solicitudes aceptadas entre dos fechas.**
+
+
+**1/07/2016**-
+Se termina el desarrollo de los siguientes módulos: **hacer una pregunta, responder una pregunta, obtener la ganancia entre dos fechas.**
+
+
+**4/07/2016**-
+Se termina el desarrollo de los siguientes módulos: **visualizar un listado de los hospedajes donde me alojé, obtener un reporte de las solicitudes aceptadas entre dos fechas .**
+
+**6/07/2016**-
+Se termina el desarrollo de los siguientes módulos: **rechazar reserva, puntuar couch.**
+
+
+**7/07/2016**-
+Se termina el desarrollo del siguiente módulo: ** puntuar usuario.**
