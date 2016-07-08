@@ -163,4 +163,4 @@ Se termina el desarrollo de los siguientes módulos: **rechazar reserva, puntuar
 
 
 **7/07/2016**-
-Se termina el desarrollo del siguiente módulo: ** puntuar usuario.**
+Se termina el desarrollo del siguiente módulo: **puntuar usuario.**
